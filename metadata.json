@@ -1,0 +1,5 @@
+{
+  "name": "GenMedia Quick-demo",
+  "description": "Upload a reference image, select an aspect ratio, and provide target demographic information to have Gemini transform your base image into a new, targeted creation.",
+  "requestFramePermissions": []
+}
